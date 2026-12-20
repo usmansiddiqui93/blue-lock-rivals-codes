@@ -1,42 +1,23 @@
 {
- "updated": "2026-12-16T02:12:58Z",
+ "updated": "2026-12-20T04:48:54Z",
  "last_checked": "2026-10-09T00:00:00Z",
- "active": [
+ "active": [],
+ "expired": [
   {
-   "code": "CHRISTMASCOMING",
-   "reward": "five OG lucky style spins",
-   "spins": 0,
-   "flows": 0,
+   "code": "YUKIMIYAREVAMP",
    "added": "2026-12-16",
-   "sources": [
-    "Beebom",
-    "Pocket Tactics"
-   ]
+   "expired": "2026-12-20"
   },
   {
    "code": "NEWTRAILERSOON",
-   "reward": "5 Lucky Flow Spins",
-   "spins": 0,
-   "flows": 5,
    "added": "2026-12-16",
-   "sources": [
-    "Beebom",
-    "Pocket Tactics"
-   ]
+   "expired": "2026-12-20"
   },
   {
-   "code": "YUKIMIYAREVAMP",
-   "reward": "5 Lucky Style Spins + 5 Lucky Flow Spins",
-   "spins": 5,
-   "flows": 5,
+   "code": "CHRISTMASCOMING",
    "added": "2026-12-16",
-   "sources": [
-    "Beebom",
-    "Pocket Tactics"
-   ]
-  }
- ],
- "expired": [
+   "expired": "2026-12-20"
+  },
   {
    "code": "NELAIKUNEXT",
    "added": "2026-10-10",
